@@ -1,0 +1,37 @@
+{
+  "nav": {
+    "home": "首页",
+    "about": "关于我",
+    "ecosystem": "生态系统",
+    "projects": "项目",
+    "masterclasses": "大师班",
+    "portfolio": "作品集",
+    "manifesto": "宣言",
+    "contact": "联系方式"
+  },
+  "footer": {
+    "rights": "曼努埃尔·埃雷拉·弗洛雷斯。版权所有。"
+  },
+  "home": {
+    "title1": "超越潮流，",
+    "title2": "我带着目标设计未来。",
+    "button_about": "关于我",
+    "button_ecosystem": "ILYRAI 生态系统",
+    "button_projects": "战略项目",
+    "button_masterclasses": "大师班",
+    "button_portfolio": "视觉作品集",
+    "button_contact": "直接联系"
+  },
+  "languages": {
+    "en": "英语",
+    "es": "西班牙语",
+    "ru": "俄语",
+    "zh": "中文",
+    "fr": "法语",
+    "it": "意大利语",
+    "pt": "葡萄牙语"
+  },
+  "general": {
+    "button_back_home": "返回首页"
+  }
+}

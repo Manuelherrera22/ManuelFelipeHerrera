@@ -1,0 +1,37 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "Chi sono",
+    "ecosystem": "Ecosistema",
+    "projects": "Progetti",
+    "masterclasses": "Masterclass",
+    "portfolio": "Portfolio",
+    "manifesto": "Manifesto",
+    "contact": "Contatti"
+  },
+  "footer": {
+    "rights": "Manuel Herrera Flórez. Tutti i diritti riservati."
+  },
+  "home": {
+    "title1": "Oltre le tendenze,",
+    "title2": "progetto il futuro con uno scopo.",
+    "button_about": "Chi sono",
+    "button_ecosystem": "Ecosistema ILYRAI",
+    "button_projects": "Progetti Strategici",
+    "button_masterclasses": "Masterclass",
+    "button_portfolio": "Portfolio Visivo",
+    "button_contact": "Contatto Diretto"
+  },
+  "languages": {
+    "en": "Inglese",
+    "es": "Spagnolo",
+    "ru": "Russo",
+    "zh": "Cinese",
+    "fr": "Francese",
+    "it": "Italiano",
+    "pt": "Portoghese"
+  },
+  "general": {
+    "button_back_home": "Torna alla Home"
+  }
+}
