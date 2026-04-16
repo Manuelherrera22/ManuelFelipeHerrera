@@ -55,6 +55,20 @@ const portfolioItemsData = [
     systemStack: ["Docker", "Kubernetes", "AWS", "Microservices"],
     coreLoop: "class HookLabs { init_architecture() { return scalable_ecosystem; } }"
   },
+  { 
+    id: 8, typeKey: "portfolio.type_ai", titleKey: "portfolio.item_exodus_title", 
+    image: "/projects/exodus.png", category: "IA", targetId: "TRGT-08",
+    livePort: "https://exodusintelligent.com/",
+    systemStack: ["React", "Supabase", "OpenAI", "LangChain"],
+    coreLoop: "kai_coach.analyze(user_profile); return migration_roadmap(optimal_route);"
+  },
+  { 
+    id: 9, typeKey: "portfolio.type_web", titleKey: "portfolio.item_orbis_title", 
+    image: "/projects/orbis.png", category: "Web", targetId: "TRGT-09",
+    livePort: "https://www.orbisrwa.com",
+    systemStack: ["Next.js", "Solidity", "Web3.js", "Prediction Markets"],
+    coreLoop: "tokenize(real_asset); validate(market); yield prediction_confidence(asset);"
+  },
 ];
 
 const categoriesConfig = [

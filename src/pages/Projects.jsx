@@ -13,6 +13,8 @@ const Projects = () => {
     { nameKey: "projects.botfx_name", descriptionKey: "projects.botfx_desc", roleKey: "projects.botfx_role", sysId: "0xBTFX", status: "EXECUTING" },
     { nameKey: "projects.kary_name", descriptionKey: "projects.kary_desc", roleKey: "projects.kary_role", sysId: "0xKARY", status: "ONLINE" },
     { nameKey: "projects.hooklabs_name", descriptionKey: "projects.hooklabs_desc", roleKey: "projects.hooklabs_role", sysId: "0xHOOK", status: "STABLE" },
+    { nameKey: "projects.exodus_name", descriptionKey: "projects.exodus_desc", roleKey: "projects.exodus_role", sysId: "0xEXDS", status: "ONLINE" },
+    { nameKey: "projects.orbis_name", descriptionKey: "projects.orbis_desc", roleKey: "projects.orbis_role", sysId: "0xORBS", status: "DEPLOYED" },
   ];
   
   const rowVariants = {

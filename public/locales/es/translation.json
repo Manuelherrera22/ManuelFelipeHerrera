@@ -37,6 +37,7 @@
     "event2022": "Liderazgo técnico en proyectos internacionales SaaS y Web3.",
     "event2024": "Desarrollo de PropLab y plataformas cartográficas de inteligencia para bienes raíces.",
     "event2025": "Consolidación de NexoZero, Growth Stars y plataformas escalables multi-tenant de próxima generación.",
+    "event2026": "Lanzamiento de Exodus Intelligent — IA conversacional para migración inteligente — y Orbis RWA — plataforma de tokenización de activos reales con mercados predictivos.",
     "video_cta": "Ver Presentación"
   },
   "projects": {
@@ -62,6 +63,12 @@
     "hooklabs_name": "Hook Labs",
     "hooklabs_desc": "Gestión de contenido, analíticas avanzadas y generación de guiones impulsados por IA para el nicho moderno del trading e inversiones.",
     "hooklabs_role": "Fundador & Arquitecto Principal",
+    "exodus_name": "Exodus Intelligent",
+    "exodus_desc": "IA para migrar inteligentemente. Agente conversacional KAI que analiza tu perfil profesional, idioma y experiencia para generar rutas migratorias óptimas con puntuaciones de elegibilidad en tiempo real.",
+    "exodus_role": "Fundador & Arquitecto de IA",
+    "orbis_name": "Orbis RWA",
+    "orbis_desc": "Haz crecer tu dinero con activos reales. Protocolo de validación que combina tokenización de activos reales (RWA) con mercados predictivos para crear un ecosistema de inversión transparente y eficiente.",
+    "orbis_role": "Fundador & Arquitecto Web3",
     "button_learn_more": "Explorar Infraestructura",
     "role_label": "Rol:"
   },
@@ -79,9 +86,12 @@
     "item_botfx_title": "Botfx",
     "item_kary_title": "Kary AI",
     "item_hooklabs_title": "Hook Labs",
+    "item_exodus_title": "Exodus Intelligent",
+    "item_orbis_title": "Orbis RWA",
     "type_saas": "SaaS",
     "type_ai": "IA",
     "type_web": "Web",
+    "type_web3": "Web3",
     "no_projects": "No hay proyectos en esta categoría por el momento."
   },
   "manifesto": {

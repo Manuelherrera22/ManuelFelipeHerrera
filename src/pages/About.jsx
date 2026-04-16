@@ -41,7 +41,8 @@ const About = () => {
     { year: "2020", status: "RUNTIME", eventKey: "about.event2020" },
     { year: "2022", status: "SCALE", eventKey: "about.event2022" },
     { year: "2024", status: "UPGRADE", eventKey: "about.event2024" },
-    { year: "2025", status: "CURRENT", eventKey: "about.event2025" },
+    { year: "2025", status: "DEPLOYED", eventKey: "about.event2025" },
+    { year: "2026", status: "CURRENT", eventKey: "about.event2026" },
   ];
 
   return (
